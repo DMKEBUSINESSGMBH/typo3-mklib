@@ -35,7 +35,7 @@
         "phpcompatibility/php-compatibility": "^9.3",
         "phpstan/phpstan": "^1.1 || ^2.0",
         "phpstan/extension-installer": "^1.1 || ^2.0",
-        "rector/rector": "^1.0 || ^2.0 <2.9",
+        "rector/rector": "^1.0 || ^2.0",
         "saschaegerer/phpstan-typo3": "^1.0 || ^2.0",
         "ssch/typo3-rector": "^2.8 | ^3.1",
         "typo3/testing-framework": "^8.0 || ^9.0"
