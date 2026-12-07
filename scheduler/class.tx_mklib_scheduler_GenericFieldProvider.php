@@ -91,7 +91,7 @@ abstract class tx_mklib_scheduler_GenericFieldProvider implements TYPO3\CMS\Sche
             if (!($taskInfo[$sKey] ?? false)) {
                 $action = $schedulerModule->getCurrentAction();
                 $editAction = Sys25\RnBase\Utility\TYPO3::isTYPO130OrHigher()
-                    ? constant('\\TYPO3\\CMS\\Scheduler\\SchedulerManagementAction::EDIT')
+                    ? constant(TYPO3\CMS\Scheduler\SchedulerManagementAction::class.'::EDIT')
                     : 'edit';
                 $taskInfo[$sKey] = $editAction == $action ? $task->getOption($sKey) : $aOptions['default'] ?? '';
             }
