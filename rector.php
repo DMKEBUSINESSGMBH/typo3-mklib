@@ -86,9 +86,13 @@ return static function (RectorConfig $rectorConfig): void {
             __DIR__.'/Configuration/*.php',
             __DIR__.'/Configuration/**/*.php',
         ],
+        // keep backwards compatibility to TYPO3 12.4
         Rector\CodingStyle\Rector\String_\UseClassKeywordForClassNameResolutionRector::class => [
             __DIR__.'/scheduler/class.tx_mklib_scheduler_GenericFieldProvider.php',
         ],
+        Rector\Php55\Rector\String_\StringClassNameToClassConstantRector::class => [
+            __DIR__.'/scheduler/class.tx_mklib_scheduler_GenericFieldProvider.php',
+        ]
     ]);
 
     // keep backwards compatibility to TYPO3 12.4
